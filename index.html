@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StockFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <aside class="sidebar">
+        <h1 class="logo">StockFlow</h1>
+        <nav>
+            <button class="nav-btn active" data-tela="dashboard">Dashboard</button>
+            <button class="nav-btn" data-tela="produtos">Produtos</button>
+            <button class="nav-btn" data-tela="movimentacoes">Movimentações</button>
+            <button class="nav-btn" data-tela="historico">Histórico</button>
+        </nav>
+    </aside> 
+    
+    <main class="conteudo">
+        
+        <section id="dashboard" class="tela ativa">
+            <h2>Dashboard</h2>
+        </section>
+        
+        <section id="produtos" class="tela">
+            <h2>Produtos</h2>
+
+            <form id="from-produto" class="card">
+                <h3>Novo produto</h3>
+                <div class="campos">
+                    <label>SKU
+                        <input type="text" id="sku" required>
+                    </label>
+                    <label>Nome
+                        <input type="text" id="nome" required>
+                    </label>
+                    <label>Categoria
+                        <input type="text" id="categoria" required>
+                     </label>
+                     <label>Quantidade
+                        <input type="number" id="quantidade" min="0" step="1" required>
+                     </label>
+                     <label>Preço (R$)
+                        <input type="number" id="preco" min="0" step="0.01" required>
+                     </label>
+                </div>
+                <button type="submit" class="btn">Cadastar</button>
+            </form>
+
+            <div class="card">
+                <h3>Lista de Produtos</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>SKU</th>
+                            <th>Nome</th>
+                            <th>Categoria</th>
+                            <th>Quantidade</th>
+                            <th>Preço</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lista-produtos"></tbody>
+                </table>
+                <p id="msg-vazio">Nenhum produto cadastrado.</p>
+            </div>
+        </section>
+        
+        <section id="movimentacoes" class="tela">
+            <h2>Movimentções</h2> 
+        </section>
+        
+        <section id="historico" class="tela">
+            <h2>Histórico</h2>
+        </section>
+    
+    </main>
+    
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
+    
